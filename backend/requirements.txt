@@ -4,3 +4,4 @@ openai
 python-dotenv
 pyodbc
 tabulate
+sqlparse>=0.4.4
